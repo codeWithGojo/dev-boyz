@@ -9,6 +9,7 @@ Website for Dev Boyz, a four-person development team in Nigeria building website
 | `index.html` | Home: hero, services preview, work preview, crew strip, students band |
 | `services.html` | Services, how it works and FAQ |
 | `work.html` | Live projects |
+| `gradepath.html` | GradePath case study. Update its progress lists as features open |
 | `team.html` | Meet the team (scrolling portrait cards) and how we work |
 | `contact.html` | Enquiry form (opens WhatsApp). `contact.html?service=Booking%20system` preselects a service |
 | `projects.html` | Final-year project topic catalogue |
