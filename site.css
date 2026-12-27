@@ -714,8 +714,8 @@ dialog.topic-dialog::backdrop { background: rgb(9 11 6 / .6); backdrop-filter: b
 .portrait.mono span::after { content: "}"; color: #5ee7df; font-weight: 400; margin-left: .08em; opacity: .75; }
 .person:hover .portrait.mono span { transform: scale(1.08); letter-spacing: -.02em; }
 .portrait.mono i { position: absolute; inset: 0; background-image: radial-gradient(rgb(198 244 50 / .18) 1px, transparent 1.5px); background-size: 9px 9px; }
-.person h3 { font: 600 19px/1.2 var(--font-display); letter-spacing: -.02em; margin-top: 18px; }
-.person h3 a:hover { color: var(--accent-ink); }
+.person h2 { font: 600 19px/1.2 var(--font-display); letter-spacing: -.02em; margin-top: 18px; }
+.person h2 a:hover { color: var(--accent-ink); }
 .person .role { color: var(--ink); font-size: 15px; margin-top: 4px; }
 .person .bio { color: var(--muted); font-size: 14px; line-height: 1.55; margin-top: 12px; }
 .person.join .portrait { display: grid; place-items: center; background: var(--panel); border-style: dashed; border-width: 1.5px; }

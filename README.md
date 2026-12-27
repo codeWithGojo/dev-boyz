@@ -17,6 +17,17 @@ Website for Dev Boyz, a four-person development team in Nigeria building website
 | `site.js` | Shared interactions: theme and font switch, intro, custom cursor, ripples, magnetic buttons, scroll reveals, menu, hero slider, WhatsApp form |
 | `catalogue.js` | Topic search, field filter, shortlist, paging and topic dialog |
 | `projects.json` | The topic list |
+| `scripts/seo.mjs` | Holds `SITE_URL` and every page's title and description. Writes the SEO tags, `sitemap.xml` and `robots.txt` |
+
+## Domain and SEO
+
+The site lives at https://www.devboyz.com.ng. To change the domain, a page title or a description, or to add a page, edit `scripts/seo.mjs` and run:
+
+```
+node scripts/seo.mjs
+```
+
+Commit the files it updates. Don't edit the tags between `seo:start` and `seo:end` by hand. A new page needs those two comments in its `<head>`.
 
 ## Themes
 
